@@ -1,4 +1,4 @@
-**Excel Data Cleaning & Formatting Guide**
+**Steps for Data Cleaning using Excel**
 
 **STEP 1: Formatting the Cells**
 
